@@ -1,0 +1,85 @@
+<div class="flex justify-start mt-6 mx-5">
+  <p-button label="{{ 'ADD' | translate }}" icon="fas fa-plus" severity="success" (click)="create()"></p-button>
+</div>
+
+<div class="card p-6 shadow rounded-lg">
+  <p-table
+    [value]="users()"
+    [paginator]="true"
+    [rows]="rows"
+    [first]="first"
+    [showCurrentPageReport]="true"
+    (onPage)="pageChange($event)"
+    [rowsPerPageOptions]="[10, 25, 50]"
+    [scrollable]="true"
+    scrollHeight="78vh"
+    [tableStyle]="{ 'min-width': '50rem' }"
+    [currentPageReportTemplate]="currentPageReportTemplate"
+    stripedRows
+    class="shadow-sm rounded-lg"
+    [sortField]="sortField"
+    [sortOrder]="sortOrder"
+    (onSort)="onSort($event)"
+  >
+    <ng-template pTemplate="header">
+      <tr class="bg-gray-100 text-gray-700">
+        <th pSortableColumn="id" class="px-4 py-2 text-left" style="width: 10%">
+          {{ 'ID' | translate }}
+          <p-sortIcon field="id"/>
+        </th>
+        <th pSortableColumn="firstname"> {{ 'FIRSTNAME' | translate }}
+          <p-sortIcon field="firstname"/>
+        </th>
+        <th pSortableColumn="lastname"> {{ 'LASTNAME' | translate }}
+          <p-sortIcon field="lastname"/>
+        </th>
+        <th class="px-4 py-2 text-center" style="width: 25%"> {{ 'ACTIONS' | translate }}</th>
+      </tr>
+      <tr>
+        <th></th>
+        <th>
+          <p-columnFilter field="firstname" matchMode="contains" placeholder="{{ 'SEARCH_FN' | translate}}" class="w-full"/>
+        </th>
+        <th>
+          <p-columnFilter field="lastname" matchMode="contains" placeholder="{{ 'SEARCH_LN' | translate}}" class="w-full"/>
+        </th>
+        <th></th>
+      </tr>
+    </ng-template>
+
+    <ng-template pTemplate="body" let-user>
+      <tr class="hover:bg-gray-50 transition-colors duration-150">
+        <td class="px-4 py-2">{{ user.id }}</td>
+        <td class="px-4 py-2">{{ user.firstname }}</td>
+        <td class="px-4 py-2">{{ user.lastname }}</td>
+        <td class="px-4 py-2 flex gap-2">
+          <p-button
+            label="{{ 'INFO' | translate }}"
+            class="p-button-text p-button-sm"
+            severity="info"
+            (click)="show(user.id)"
+            aria-label="Infos"
+            icon="fas fa-circle-info"
+          />
+          <p-button
+            label=" {{ 'EDIT' | translate }}"
+            class="p-button-text p-button-sm"
+            severity="warn"
+            (click)="edit(user.id)"
+            aria-label="Modifier"
+            icon="fas fa-pencil-alt"
+          />
+          <p-confirmPopup/>
+          <p-button
+            label=" {{ 'DELETE' | translate }}"
+            class="p-button-text p-button-sm"
+            severity="danger"
+            (click)="delete($event, user.id)"
+            aria-label="Supprimer"
+            icon="fas fa-trash-alt"
+          />
+        </td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div>

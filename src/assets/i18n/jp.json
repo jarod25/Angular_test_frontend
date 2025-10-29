@@ -1,0 +1,36 @@
+{
+  "LOGOUT": "ログアウト",
+  "ID": "識別子",
+  "FIRSTNAME": "名前",
+  "LASTNAME": "苗字",
+  "ACTIONS": "操作",
+  "EDIT": "編集",
+  "DELETE": "削除",
+  "CONFIRM_DELETE": "このユーザーを削除してもよろしいですか？",
+  "CANCEL": "キャンセル",
+  "SAVE": "保存",
+  "ADD": "追加",
+  "INFO": "情報",
+  "SEARCH_FN": "名前で検索",
+  "SEARCH_LN": "苗字で検索",
+  "BACK": "戻る",
+  "ERROR_FN": "名前は必須です。",
+  "ERROR_LN": "苗字は必須です。",
+  "SUBMIT": "送信",
+  "RESET": "リセット",
+  "NO_USERS": "ユーザーが見つかりません。",
+  "PAGINATOR": {
+    "CURRENT_PAGE_REPORT_TEMPLATE": "ページ {currentPage} / {totalPages}"
+  },
+  "FILTERS": {
+    "TEXT": {
+      "STARTS_WITH": "で始まる",
+      "ENDS_WITH": "で終わる",
+      "CONTAINS": "を含む",
+      "NOT_CONTAINS": "を含まない",
+      "EQUALS": "と等しい",
+      "NOT_EQUALS": "と等しくない",
+      "NO_FILTERS": "フィルターなし"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<div class="card">
+  <p-menubar [model]="items">
+    <ng-template #start>
+      <img ngSrc="assets/icons/logo.png" alt="Logo" width="40" height="40"
+           class=" mr-2">
+    </ng-template>
+
+    <ng-template #end>
+      <div class="flex items-center gap-2">
+
+        <button (click)="switchLang('fr')" [disabled]="currentLang === 'fr'" class="lang-button">
+          <img ngSrc="assets/icons/fr-flag.png" alt="Français" width="24" height="16"
+               class="rounded border border-gray-500"/>
+        </button>
+
+        <button (click)="switchLang('en')" [disabled]="currentLang === 'en'" class="lang-button">
+          <img ngSrc="assets/icons/en-flag.png" alt="English" width="24" height="16"
+               class="rounded border border-gray-500"/>
+        </button>
+
+        <button (click)="switchLang('jp')" [disabled]="currentLang === 'jp'" class="lang-button">
+          <img ngSrc="assets/icons/jp-flag.png" alt="日本語" width="24" height="16"
+               class="rounded border border-gray-500"/>
+        </button>
+
+
+        <button
+          class="btn-icon"
+          (click)="toggleDarkMode()"
+          [attr.aria-label]="isDarkMode ? 'Mode clair' : 'Mode sombre'">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="border p-2 rounded" (click)="logout()">
+          <i class="fas fa-arrow-right-from-bracket mr-2"></i>
+          {{ 'LOGOUT' | translate }}
+        </button>
+      </div>
+    </ng-template>
+  </p-menubar>
+</div>

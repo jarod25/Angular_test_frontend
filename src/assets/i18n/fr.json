@@ -1,0 +1,36 @@
+{
+  "LOGOUT": "Se déconnecter",
+  "ID": "Identifiant",
+  "FIRSTNAME": "Prénom",
+  "LASTNAME": "Nom",
+  "ACTIONS": "Actions",
+  "EDIT": "Modifier",
+  "DELETE": "Supprimer",
+  "CONFIRM_DELETE": "Êtes-vous sûr de vouloir supprimer cet utilisateur ?",
+  "CANCEL": "Annuler",
+  "SAVE": "Enregistrer",
+  "ADD": "Ajouter",
+  "INFO": "Informations",
+  "SEARCH_FN": "Rechercher par prénom",
+  "SEARCH_LN": "Rechercher par nom",
+  "BACK": "Retour",
+  "ERROR_FN": "Le prénom est requis.",
+  "ERROR_LN": "Le nom est requis.",
+  "SUBMIT": "Soumettre",
+  "RESET": "Réinitialiser",
+  "NO_USERS": "Aucun utilisateur trouvé.",
+  "PAGINATOR": {
+    "CURRENT_PAGE_REPORT_TEMPLATE": "Page {currentPage} sur {totalPages}"
+  },
+  "FILTERS": {
+    "TEXT": {
+      "STARTS_WITH": "Commence par",
+      "ENDS_WITH": "Se termine par",
+      "CONTAINS": "Contient",
+      "NOT_CONTAINS": "Ne contient pas",
+      "EQUALS": "Égal à",
+      "NOT_EQUALS": "Différent de",
+      "NO_FILTERS": "Aucun filtre"
+    }
+  }
+}
